@@ -88,4 +88,4 @@ O progresso é salvo no armazenamento local do navegador. Isso permite manter as
 
 **Desenvolvido por Luiz Felippe Fuly Netto da Silva.**
 
-Contato: [lfelippenetto@gmail.com](mailto:lfelippenetto@gmail.com) · [GitHub](https://github.com/LLLuizin)
+Contato: [lfelippenetto@gmail.com](mailto:lfelippenetto@gmail.com) · [GitHub](https://github.com/FulyLuizin)
