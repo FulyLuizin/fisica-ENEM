@@ -65,8 +65,8 @@ A plataforma reúne um mapa de assuntos, explicações, exemplos, ferramentas de
 ### Passo a passo
 
 ~~~bash
-git clone https://github.com/LLLuizin/Fisica-enemm.git
-cd Fisica-enemm
+git clone https://github.com/FulyLuizin/fisica-ENEM.git
+cd fisica-ENEM
 npm install
 npm run dev
 ~~~
