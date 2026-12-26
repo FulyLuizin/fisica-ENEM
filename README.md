@@ -9,6 +9,9 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=222)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 
+
+[**Acessar o site**](https://fisica-enem-byfulyluiz.vercel.app)
+
 </div>
 
 ![Página inicial de Física na Real](./portfolio-preview.png)
